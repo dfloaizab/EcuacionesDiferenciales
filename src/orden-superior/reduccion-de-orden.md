@@ -2,7 +2,7 @@
 
 **Prerrequisitos:** ecuaciones lineales de primer orden (variables separables), derivada de un producto, linealidad.
 
-## La idea
+## La idea:
 
 Considera la ecuación lineal homogénea de segundo orden
 
