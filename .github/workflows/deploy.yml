@@ -24,14 +24,6 @@ jobs:
         with:
           mdbook-version: '0.5.4'
 
-      - name: Diagnóstico
-        run: |
-          mdbook --version
-          echo "--- book.toml ---"
-          cat book.toml
-          echo "--- línea del paso 2 ---"
-          grep -n "Proponemos" src/orden-superior/reduccion-de-orden.md
-
       - name: Compilar el libro
         run: mdbook build
 
