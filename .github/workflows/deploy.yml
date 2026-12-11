@@ -16,11 +16,28 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: peaceiris/actions-mdbook@v2
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar mdBook
+        uses: peaceiris/actions-mdbook@v2
         with:
-          mdbook-version: 'latest'
-      - run: mdbook build
+          mdbook-version: '0.5.4'
+
+      - name: Diagnóstico
+        run: |
+          mdbook --version
+          echo "--- book.toml ---"
+          cat book.toml
+          echo "--- línea del paso 2 ---"
+          grep -n "Proponemos" src/orden-superior/reduccion-de-orden.md
+
+      - name: Compilar el libro
+        run: mdbook build
+
+      - name: Diagnóstico del HTML generado
+        run: grep -n "Proponemos" book/orden-superior/reduccion-de-orden.html
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
