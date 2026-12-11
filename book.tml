@@ -7,3 +7,4 @@ src = "src"
 [output.html]
 mathjax-support = true
 default-theme = "light"
+smart-punctuation = false
