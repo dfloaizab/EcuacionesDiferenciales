@@ -1,6 +1,6 @@
 # Presentación
 
-Este libro reúne algunos apuntes de mi cuaderno de **Ecuaciones Diferenciales** del año 2007, acompañados de una explicación paso a paso y algunas referencias a fuentes bibliográficas conocidas, como el libro de Dennis G. Zill (amo ese libro). (Gracias, profesora Marianela)
+Este libro reúne algunos apuntes de mi cuaderno de **Ecuaciones Diferenciales** del año 2007, acompañados de una explicación paso a paso y algunas referencias a fuentes bibliográficas conocidas, como el libro de Dennis G. Zill (amo ese libro).
 
 ## Cómo usarlo
 
