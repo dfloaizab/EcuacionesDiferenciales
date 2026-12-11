@@ -6,10 +6,9 @@ document.addEventListener("DOMContentLoaded", function () {
   footer.className = "autor-footer";
   footer.innerHTML =
     "<hr>" +
-    "<p><strong>Tu Nombre</strong><br>" +
-    "Docente-investigador · Universidad Santiago de Cali<br>" +
-    '<a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a> · ' +
-    '<a href="https://github.com/TU_USUARIO">GitHub</a></p>' +
+    "<p><strong>Diego Fernando Loaiza Buitrago, 2007</strong><br>" +   
+    '<a href="mailto:dfloaiza@gmail.com">tu-correo@ejemplo.com</a> · ' +
+    '<a href="https://github.com/dfloaizab">GitHub</a></p>' +
     "<p><small>© 2026 · Material de apoyo para estudiantes</small></p>";
   main.appendChild(footer);
 });
