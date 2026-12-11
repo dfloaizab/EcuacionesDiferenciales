@@ -6,9 +6,9 @@ document.addEventListener("DOMContentLoaded", function () {
   footer.className = "autor-footer";
   footer.innerHTML =
     "<hr>" +
-    "<p><strong>Diego Fernando Loaiza Buitrago, 2007</strong><br>" +   
-    '<a href="mailto:dfloaiza@gmail.com">tu-correo@ejemplo.com</a> · ' +
+    "<p><strong>Diego Fernando Loaiza Buitrago</strong><br>" +   
+    '<a href="mailto:dfloaiza@gmail.com">dfloaiza@gmail.com</a> · ' +
     '<a href="https://github.com/dfloaizab">GitHub</a></p>' +
-    "<p><small>© 2026 · Material de apoyo para estudiantes</small></p>";
+    "<p><small>© 2026 · Material de apoyo para estudiantes, hecho con amor en Santiago de Cali.</small></p>";
   main.appendChild(footer);
 });
