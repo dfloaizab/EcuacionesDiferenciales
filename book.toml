@@ -1,0 +1,10 @@
+[book]
+title = "Ecuaciones Diferenciales — Apuntes comentados"
+authors = ["Docente-investigador, Universidad Santiago de Cali"]
+language = "es"
+src = "src"
+
+[output.html]
+mathjax-support = true
+smart-punctuation = false
+default-theme = "light"
