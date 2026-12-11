@@ -1,4 +1,6 @@
-# Presentación
+# Ecuaciones Diferenciales (ejercicios hechos y apuntes, 2007)
+## (Diego Fernando Loaiza Buitrago, dfloaiza@gmail.com)
+## Presentación
 
 Este libro reúne algunos apuntes de mi cuaderno de **Ecuaciones Diferenciales**, acompañados de una explicación paso a paso.
 
