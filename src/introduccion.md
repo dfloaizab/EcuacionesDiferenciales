@@ -1,6 +1,6 @@
 # Presentación
 
-Este libro reúne mis apuntes manuscritos de **Ecuaciones Diferenciales**, acompañados de una explicación paso a paso.
+Este libro reúne algunos apuntes de mi cuaderno de **Ecuaciones Diferenciales**, acompañados de una explicación paso a paso.
 
 ## Cómo usarlo
 
