@@ -1,0 +1,11 @@
+# Presentación
+
+Este libro reúne mis apuntes manuscritos de **Ecuaciones Diferenciales**, acompañados de una explicación paso a paso.
+
+## Cómo usarlo
+
+1. Mira primero la **foto del cuaderno** (el procedimiento tal como se escribe a mano).
+2. Lee la **explicación paso a paso** y verifica cada línea.
+3. Intenta el ejercicio propuesto al final de cada sección antes de ver la solución.
+
+> Las fórmulas están escritas en LaTeX; si no las ves bien, recarga la página con conexión a internet (MathJax).
