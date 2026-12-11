@@ -8,3 +8,5 @@ src = "src"
 mathjax-support = true
 smart-punctuation = false
 default-theme = "light"
+additional-css = ["footer.css"]
+additional-js = ["footer.js"]
