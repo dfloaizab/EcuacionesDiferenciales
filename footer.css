@@ -1,3 +1,10 @@
+.autor-footer {
+  margin-top: 3em;
+  font-size: 0.9em;
+  opacity: 0.8;
+  text-align: center;
+}
+
 .autor-footer .bandera {
   height: 1em;
   width: auto;
